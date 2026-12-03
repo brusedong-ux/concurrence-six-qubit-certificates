@@ -5,7 +5,7 @@
     "python_version": "3.12.14",
     "python_exact_checks_executed": true,
     "symbolic_resultants_regenerated_in_this_run": false,
-    "scope": "Theorem 5 restricted symmetric four-amplitude paired six-qubit family",
+    "scope": "Theorem 3 restricted symmetric four-amplitude paired six-qubit family",
     "arbitrary_six_qubit_global_optimality_proved": false,
     "formal_proof_assistant_verification": false,
     "elapsed_seconds": 4.538,
@@ -56,5 +56,5 @@
       "purity_derivative_factors.txt": true
     }
   },
-  "scope": "Restricted-family Theorem 5 algebraic verification, not unrestricted global optimality or formal proof-assistant verification."
+  "scope": "Restricted-family Theorem 3 algebraic verification, not unrestricted global optimality or formal proof-assistant verification."
 }

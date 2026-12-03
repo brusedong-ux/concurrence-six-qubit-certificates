@@ -96,7 +96,7 @@ def main():
         "status": "passed", "python_version": platform.python_version(),
         "python_exact_checks_executed": True,
         "symbolic_resultants_regenerated_in_this_run": False,
-        "scope": "Theorem 5 restricted symmetric four-amplitude paired six-qubit family",
+        "scope": "Theorem 3 restricted symmetric four-amplitude paired six-qubit family",
         "arbitrary_six_qubit_global_optimality_proved": False,
         "formal_proof_assistant_verification": False,
         "elapsed_seconds": round(time.perf_counter()-start, 3),

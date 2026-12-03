@@ -1,5 +1,5 @@
 {
-  "scope": "Exact algebraic checks supporting Theorem 5 within the nonnegative symmetric four-amplitude paired six-qubit family.",
+  "scope": "Exact algebraic checks supporting Theorem 3 within the nonnegative symmetric four-amplitude paired six-qubit family.",
   "paper": "Trade-off between Cross-System Pairwise Entanglement and Subsystem Purity in Multiqubit Systems",
   "manuscript_sha256": "3759bd3f512b87460ec11ce23f258dcad1c8961a2b88d9166615afbdcd188863",
   "upstream_files": {
