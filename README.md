@@ -1,10 +1,10 @@
 # Six-qubit concurrence certificates
 
-Exact algebraic verification code supporting **Theorem 3 and Appendix B** of
-*Trade-off between Cross-System Pairwise Entanglement and Subsystem Purity in
-Multiqubit Systems* by Dong-Dong Dong, Xue-Ke Song, Liu Ye and Dong Wang.
+Exact algebraic verification code supporting **Theorem 4 and Appendix B** of
+*Cross-System Pairwise Entanglement — Lower Bounds on I-Concurrence and
+Trade-offs with Subsystem Purity*.
 
-The same result was numbered Theorem 5 in the manuscript snapshot used to prepare the original certificate release.
+Earlier manuscript snapshots numbered this same result Theorems 3 and 5.
 
 ## Scope
 
